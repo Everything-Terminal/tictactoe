@@ -1,0 +1,6 @@
+tictactoe
+*.o
+*.out
+*.swp
+*.swo
+.DS_Store
